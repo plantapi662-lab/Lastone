@@ -1,0 +1,3 @@
+# Ignore les dossiers et fichiers inutiles
+node_modules/
+npm-debug.log
